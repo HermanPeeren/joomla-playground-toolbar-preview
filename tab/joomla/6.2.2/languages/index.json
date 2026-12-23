@@ -1,0 +1,397 @@
+{
+    "joomla": "6.2.2",
+    "packs": {
+        "af-ZA": {
+            "name": "Afrikaans",
+            "version": "6.2.1.1",
+            "file": "af-ZA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-afrikaans/6-2-1-1/af-za_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "cac8d5c124de5fbd1a17ba96b7a6e1a428f61a30d1548334cfea76526138617c"
+        },
+        "ar-AA": {
+            "name": "Arabic Unitag",
+            "version": "6.2.1.1",
+            "file": "ar-AA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-arabic-unitag/6-2-1-1/ar-aa_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "2ba6f5e846a5a17ce9a3037b95fda86b9e278a0fac12afd2eed0df516403b712"
+        },
+        "be-BY": {
+            "name": "Belarusian",
+            "version": "6.2.2.1",
+            "file": "be-BY.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla-6-belarusian/6-2-2-1/be-by_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "6cc5681929f1ba74fc909705d2787c7e5c5e7f713b2ff1577f673072936b1c39"
+        },
+        "bg-BG": {
+            "name": "Bulgarian",
+            "version": "6.0.3.1",
+            "file": "bg-BG.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-bulgarian/6-0-3-1/bg-bg_joomla_lang_full_6-0-3v1-zip?format=zip",
+            "sha256": "ead7478264d85c4877d1922bb3e8fbb4cc8001fc5c1a01b9701da0900dab4574"
+        },
+        "ca-ES": {
+            "name": "Catalan",
+            "version": "6.2.2.1",
+            "file": "ca-ES.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-catalan/6-2-2-1/ca-es_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "ff0a882e25825ad90bdc5b221184d44be5fffa33901a6d34878399a4f6d04e16"
+        },
+        "cs-CZ": {
+            "name": "Czech",
+            "version": "6.2.1.6",
+            "file": "cs-CZ.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-czech/6-2-1-6/cs-cz_joomla_lang_full_6-2-1v6-zip?format=zip",
+            "sha256": "03590381253350ee46cd5bc435183a7b9a432b4544084de17640b0ca6346f109"
+        },
+        "cy-GB": {
+            "name": "Welsh",
+            "version": "6.2.2.1",
+            "file": "cy-GB.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-welsh/6-2-2-1/cy-gb_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "51a949790a9cdab65550100fef6e0425f3dffa06ef75acf77b72c202053f9704"
+        },
+        "da-DK": {
+            "name": "Danish",
+            "version": "6.2.1.1",
+            "file": "da-DK.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-danish/6-2-1-1/da-dk_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "ce69268dea42e90147a93b11d775bf9333e8d330223582901dee3cd2a6e04a76"
+        },
+        "de-AT": {
+            "name": "German, Austria",
+            "version": "6.2.2.1",
+            "file": "de-AT.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-german-austria/6-2-2-1/de-at_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "17a33930474de005cae0cff59c48005659ab4a1f4b3612d6120fd2bf3e177b64"
+        },
+        "de-CH": {
+            "name": "German, Switzerland",
+            "version": "6.2.2.1",
+            "file": "de-CH.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-german-switzerland/6-2-2-1/de-ch_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "3d283afe6cc4f1b80b683ad462e956d4feb6bcc53e28e63ac685b90c94a7654f"
+        },
+        "de-DE": {
+            "name": "German",
+            "version": "6.2.2.1",
+            "file": "de-DE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-german/6-2-2-1/de-de_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "d75d463e503a29e25d3c9e8b5b972182fc7dd67ac131ea0b737bdf184bcaa827"
+        },
+        "de-LI": {
+            "name": "German, Liechtenstein",
+            "version": "6.2.2.1",
+            "file": "de-LI.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-german-liechtenstein/6-2-2-1/de-li_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "292924dfaf4ef709aa4dce9030c4eab13dfa289ef0b92b34c1e079164925cae8"
+        },
+        "de-LU": {
+            "name": "German, Luxembourg",
+            "version": "6.2.2.1",
+            "file": "de-LU.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-german-luxembourg/6-2-2-1/de-lu_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "7e5768410550c00ef9a8bc058b1c4bd4e3262ba990bad099dfe70ec05091f3b6"
+        },
+        "el-GR": {
+            "name": "Greek",
+            "version": "6.2.1.1",
+            "file": "el-GR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-greek/6-2-1-1/el-gr_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "6e9c1a6132584499aca8cc503baa4d93237ebac2cd158c940afc883bacec962f"
+        },
+        "en-AU": {
+            "name": "English, Australia",
+            "version": "6.2.0.1",
+            "file": "en-AU.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-english-australia/6-2-0-1/en-au_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "9761c669d592021df2011f28a3c7f35f78c29edaa9cd30181684d08b961ce474"
+        },
+        "en-CA": {
+            "name": "English, Canada",
+            "version": "6.2.0.1",
+            "file": "en-CA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-english-canada/6-2-0-1/en-ca_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "c77f5cc42d8bb84c8cbf1b271b1a9024290893afd59c529ff910fb67d11396c1"
+        },
+        "en-NZ": {
+            "name": "English, New Zealand",
+            "version": "6.2.0.1",
+            "file": "en-NZ.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-english-new-zealand/6-2-0-1/en-nz_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "36381b1418de91e681b759749721708c12432ac8bdafec185e8a556a9bdd8b6a"
+        },
+        "en-US": {
+            "name": "English, USA",
+            "version": "6.2.0.1",
+            "file": "en-US.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-english-us/6-2-0-1/en-us_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "2bd607673d5df862d16849ce79e40c490f21d785d86263ea02e4fc7378733996"
+        },
+        "es-ES": {
+            "name": "Spanish",
+            "version": "6.2.2.1",
+            "file": "es-ES.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-spanish/6-2-2-1/es-es_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "c0aa2d442259305fd3751a2d0574e322cbfe63a8bd40c186d7c692cc51d7b558"
+        },
+        "et-EE": {
+            "name": "Estonian",
+            "version": "6.1.4.1",
+            "file": "et-EE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-estonian/6-1-4-1/et-ee_joomla_lang_full_6-1-4v1-zip?format=zip",
+            "sha256": "4380d45993c94d677ec43dd474fafbb79f51448991c2a01ce41efbaa0cad5778"
+        },
+        "eu-ES": {
+            "name": "Basque",
+            "version": "6.1.4.1",
+            "file": "eu-ES.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-basque/6-1-4-1/eu-es_joomla_lang_full_6-1-4v1-zip?format=zip",
+            "sha256": "6b02ad033f08fc88bd027cf8f145feff2578edcf9e39ba59bec8a18f85fd3951"
+        },
+        "fa-IR": {
+            "name": "Persian Farsi",
+            "version": "6.2.2.1",
+            "file": "fa-IR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-persian-farsi/6-2-2-1/fa-ir_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "9527907ab841801efe9ece7436b4f9f3eb6d3c0e9b8dc29019445d2abdc982b2"
+        },
+        "fi-FI": {
+            "name": "Finnish",
+            "version": "6.2.0.1",
+            "file": "fi-FI.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-finnish/6-2-0-1/fi-fi_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "77ef454191335e72d417b12dfef8e7fce3e192ef88172ef3e70f5696b600c6ed"
+        },
+        "fr-CA": {
+            "name": "French, Canada",
+            "version": "6.2.2.1",
+            "file": "fr-CA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-french-canada/6-2-2-1/fr-ca_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "a1f540fa0832826ea80f11d9885ae055fc7d1383a3cf97c66ee2d1bdb27405aa"
+        },
+        "fr-FR": {
+            "name": "French",
+            "version": "6.2.2.1",
+            "file": "fr-FR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-french/6-2-2-1/fr-fr_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "82bbedf39d8e8a834e858dd7b1e4253020deb2a87884cc5c25063da1e3843331"
+        },
+        "ga-IE": {
+            "name": "Irish",
+            "version": "6.1.2.1",
+            "file": "ga-IE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-irish/6-1-2-1/ga-ie_joomla_lang_full_6-1-2v1-zip?format=zip",
+            "sha256": "d8e4c5782e3273f2f0020f93c6e6e1663fa462830309050545a8fd6b1660c791"
+        },
+        "he-IL": {
+            "name": "Hebrew",
+            "version": "6.1.4.3",
+            "file": "he-IL.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-hebrew/6-1-4-3/he-il_joomla_lang_full_6-1-4v3-zip?format=zip",
+            "sha256": "ea1b6d8dd0bb3de37574e58beb056d0d80f8d66f4ae226c20059cfd2fe396e6a"
+        },
+        "hr-HR": {
+            "name": "Croatian",
+            "version": "6.0.3.2",
+            "file": "hr-HR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-croatian/6-0-3-2/hr-hr_joomla_lang_full_6-0-3v2-zip?format=zip",
+            "sha256": "203b055114c7c2ee309041c50bec94540b0d8a17d3a0e507a1341c7e817fb1a9"
+        },
+        "hu-HU": {
+            "name": "Hungarian",
+            "version": "6.2.0.1",
+            "file": "hu-HU.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-hungarian/6-2-0-1/hu-hu_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "2897c67b606804d045ebf0446c67e50b96685f5d218a5edbac0921440cea5ab1"
+        },
+        "it-IT": {
+            "name": "Italian",
+            "version": "6.2.2.1",
+            "file": "it-IT.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-italian/6-2-2-1/it-it_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "b70c175c495ff952b5e786b9e42e6981059ef77955823432fba63a1aa33a7fee"
+        },
+        "ja-JP": {
+            "name": "Japanese",
+            "version": "6.2.2.1",
+            "file": "ja-JP.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-japanese/6-2-2-1/ja-jp_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "2006d60b63837b390af633cc72a1953c492fd05781260c1df6c7a869c7296f46"
+        },
+        "ka-GE": {
+            "name": "Georgian",
+            "version": "6.2.2.1",
+            "file": "ka-GE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-georgian/6-2-2-1/ka-ge_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "bd311e36dbd70d9a41594a1a1ff71991e0e311efc5f78686eeb01f38276dba60"
+        },
+        "kk-KZ": {
+            "name": "Kazakh",
+            "version": "6.2.0.2",
+            "file": "kk-KZ.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-kazakh/6-2-0-2/kk-kz_joomla_lang_full_6-2-0v2-zip?format=zip",
+            "sha256": "64e1de9ccbc203c3f314f37b5d1acf569e33af6457f4c768374210d8de67c2c2"
+        },
+        "lo-LA": {
+            "name": "Laotian",
+            "version": "6.0.4.1",
+            "file": "lo-LA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla-6-laotian/6-0-4-1/lo-la_joomla_lang_full_6-0-4v1-zip?format=zip",
+            "sha256": "78c4e577815c5c9b9b14ce40545fbc354a48f501f91fc460386aedd45abbc06c"
+        },
+        "lt-LT": {
+            "name": "Lithuanian",
+            "version": "6.1.3.2",
+            "file": "lt-LT.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-lithuanian/6-1-3-2/lt-lt_joomla_lang_full_6-1-3v2-zip?format=zip",
+            "sha256": "433d56b12795a2a25d4ed57eb1495e20eb930c854500a80aeaf210c6c6d760c5"
+        },
+        "lv-LV": {
+            "name": "Latvian",
+            "version": "6.0.3.1",
+            "file": "lv-LV.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-latvian/6-0-3-1/lv-lv_joomla_lang_full_6-0-3v1-zip?format=zip",
+            "sha256": "871090a75a9931bb242c1a584813debef3d56b7e2530b76bedfebe1491ad1656"
+        },
+        "ms-MY": {
+            "name": "Malay",
+            "version": "6.2.2.3",
+            "file": "ms-MY.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-malay/6-2-2-3/ms-my_joomla_lang_full_6-2-2v3-zip?format=zip",
+            "sha256": "052b409c115429a57585a4e13d0a1fd46341b36312b792efd1a8c636302c99b9"
+        },
+        "nb-NO": {
+            "name": "Norwegian Bokm\u00e5l",
+            "version": "6.2.2.1",
+            "file": "nb-NO.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-norwegian-bokmal/6-2-2-1/nb-no_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "0feb2afc1e5ad13c6b71bca1caa58803d8c1ced6d05434861cefc6405954b553"
+        },
+        "nl-BE": {
+            "name": "Flemish",
+            "version": "6.6.2.1",
+            "file": "nl-BE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-flemish/6-6-2-1/nl-be_joomla_lang_full_6-6-2v1-zip?format=zip",
+            "sha256": "3f3931ff70947332b9de95dda14af9821a93318973cf53cb81b92eb2cf7824a8"
+        },
+        "nl-NL": {
+            "name": "Dutch",
+            "version": "6.2.1.1",
+            "file": "nl-NL.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-dutch/6-2-1-1/nl-nl_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "85775c209e713a8b7c74f8f0313ff080685aa8ec89b0ef92746b9ac22da949a8"
+        },
+        "pl-PL": {
+            "name": "Polish",
+            "version": "6.0.0.1",
+            "file": "pl-PL.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-polish/6-0-0-1/pl-pl_joomla_lang_full_6-0-0v1-zip?format=zip",
+            "sha256": "26a94b0ca5e86231c066089779cd0b72132be7c648a2681e282376d125f7cfea"
+        },
+        "pt-BR": {
+            "name": "Portuguese, Brazil",
+            "version": "6.0.3.1",
+            "file": "pt-BR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-portuguese-brazil/6-0-3-1/pt-br_joomla_lang_full_6-0-3v1-zip?format=zip",
+            "sha256": "07187e1e87f862aa94bbf3bf675837dc18bff1b6e0d89d74b539c724181b1000"
+        },
+        "pt-PT": {
+            "name": "Portuguese, Portugal",
+            "version": "6.1.0.1",
+            "file": "pt-PT.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-portuguese-portugal/6-1-0-1/pt-pt_joomla_lang_full_6-1-0v1-zip?format=zip",
+            "sha256": "48659cbce54affa14b8df268cc18556cf391e4ae3ba82e29c4445e0a9162bc37"
+        },
+        "ro-RO": {
+            "name": "Romanian",
+            "version": "6.0.0.1",
+            "file": "ro-RO.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-romanian/6-0-0-1/ro-ro_joomla_lang_full_6-0-0v1-zip?format=zip",
+            "sha256": "cc646a8738c703b17208c95fde59605c975a63b42d302f4d33f65ff96dca2c2a"
+        },
+        "ru-RU": {
+            "name": "Russian",
+            "version": "6.2.0.1",
+            "file": "ru-RU.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-russian/6-2-0-1/ru-ru_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "aecf3497a19bcd0e71e0d110493f9fedbbb2b6b77d4f40a9d14f274bbc887aeb"
+        },
+        "sk-SK": {
+            "name": "Slovak",
+            "version": "6.2.2.1",
+            "file": "sk-SK.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-slovak/6-2-2-1/sk-sk_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "648c3f7df7c8171b4bba18c8af7358a8930e09b1c7df32af21d94be1c37b5ca8"
+        },
+        "sl-SI": {
+            "name": "Slovenian",
+            "version": "6.2.2.1",
+            "file": "sl-SI.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-slovenian/6-2-2-1/sl-si_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "93d353681743073e571a1bead4dab6a595307381b3b296716120237c95f618bc"
+        },
+        "sr-RS": {
+            "name": "Serbian, Cyrillic",
+            "version": "6.2.1.1",
+            "file": "sr-RS.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-serbian-cyrillic/6-2-1-1/sr-rs_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "13dffa184da43aae8a25a98a0190b45efdbb63ebdd50acf52bb13961416583e0"
+        },
+        "sr-YU": {
+            "name": "Serbian, Latin",
+            "version": "6.2.0.1",
+            "file": "sr-YU.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-serbian-latin/6-2-0-1/sr-yu_joomla_lang_full_6-2-0v1-zip?format=zip",
+            "sha256": "29dbb6777159c50658d2360a33f2541e8c5afa7171a1cc5ca163bbcb32cd54ae"
+        },
+        "sv-SE": {
+            "name": "Swedish",
+            "version": "6.2.2.1",
+            "file": "sv-SE.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-swedish/6-2-2-1/sv-se_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "95a72d4ba2588a85e453f28946e3a7f861bb422f1d566d811c573ac42f3357bf"
+        },
+        "ta-IN": {
+            "name": "Tamil, India",
+            "version": "6.2.2.1",
+            "file": "ta-IN.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-tamil-india/6-2-2-1/ta-in_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "904ad387e0121f921cc7754e26a7046759ae6d0173cb2111e4cfae10d5a6344a"
+        },
+        "th-TH": {
+            "name": "Thai",
+            "version": "6.0.0.2",
+            "file": "th-TH.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-thai/6-0-0-2/th-th_joomla_lang_full_6-0-0v2-zip?format=zip",
+            "sha256": "7989b025272a1ae5aeb38395d969e3f614abd7b43e508bca5f96d3940f7202af"
+        },
+        "tr-TR": {
+            "name": "Turkish",
+            "version": "6.2.2.1",
+            "file": "tr-TR.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-turkish/6-2-2-1/tr-tr_joomla_lang_full_6-2-2v1-zip?format=zip",
+            "sha256": "b2f6d62baac833e5ceff9eac4810df172036362df451d71082ebf4dbd168e9e0"
+        },
+        "uk-UA": {
+            "name": "Ukrainian",
+            "version": "6.2.1.1",
+            "file": "uk-UA.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-ukrainian/6-2-1-1/uk-ua_joomla_lang_full_6-2-1v1-zip?format=zip",
+            "sha256": "9555f15bc83c0fab95aa9b42091515069e56eed3b5d80e72a4c1a22b35740ae2"
+        },
+        "zh-CN": {
+            "name": "Chinese, Simplified",
+            "version": "6.0.1.4",
+            "file": "zh-CN.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-chinese-simplified/6-0-1-4/zh-cn_joomla_lang_full_6-0-1v4-zip?format=zip",
+            "sha256": "d2758165800993b060dc4c4c5fda25951ddb75aec506b5ed7201bb9e8e276bca"
+        },
+        "zh-TW": {
+            "name": "Chinese, Traditional",
+            "version": "6.0.4.1",
+            "file": "zh-TW.zip",
+            "downloadurl": "https://downloads.joomla.org/language-packs/translations-joomla6/downloads/joomla6-chinese-traditional/6-0-4-1/zh-tw_joomla_lang_full_6-0-4v1-zip?format=zip",
+            "sha256": "1cb38ab03ca47cddbc6beedb0ae8372ebd31675ec207f331a009f42299a98a60"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "default": "6.2.2",
+    "versions": [
+        {
+            "joomla": "6.2.2",
+            "driver": "mysqlonsqlite",
+            "built": "2026-12-15T20:01:28+00:00",
+            "siteZip": 12886909,
+            "mediaFiles": 1252,
+            "mediaBytes": 33740096,
+            "packageIndex": "package-index.json",
+            "languages": 56
+        }
+    ]
+}

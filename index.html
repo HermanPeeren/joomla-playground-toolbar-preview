@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <title>Joomla Playground: toolbar previews</title>
+  <style>
+    :root { color-scheme: light dark; --link: light-dark(#1a5fb4, #8db8f0); }
+    body { max-inline-size: 44rem; margin: 2rem auto; padding-inline: 1rem; font: 1rem/1.6 system-ui, sans-serif; background: light-dark(#fff, #1b2335); color: light-dark(#1a1a1a, #e6ebf4); }
+    a { color: var(--link); }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Joomla Playground: toolbar previews</h1>
+    <p>Temporary test versions of a toolbar that collapses, for
+      <a href="https://github.com/joomla-projects/joomla-playground/pull/103">pull request 103</a> of the Joomla
+      Playground. This is not the official playground: that is at
+      <a href="https://playground.joomla.org/">playground.joomla.org</a>.</p>
+    <h2><a href="brian/?new">Brian's version</a></h2>
+    <p>The pull request as Brian Teeman made it: a tab at the top centre hides the toolbar completely.</p>
+    <h2><a href="tab/?new">Tab version</a></h2>
+    <p>Brian's tab, labelled “Show Playground Toolbar”, with a smooth slide. The browser remembers the choice, and an
+      error opens the toolbar.</p>
+    <h2><a href="improved/?new">Strip version</a></h2>
+    <p>As the tab version, but the toolbar slides to a slim strip that covers nothing of the site.</p>
+    <h2>Good to know</h2>
+    <ul>
+      <li>The previews offer only one Joomla version, and no prebuilt demos.</li>
+      <li>Playgrounds run in your browser. They are thrown away when you close the tab, unless you save them.</li>
+    </ul>
+  </main>
+</body>
+</html>
