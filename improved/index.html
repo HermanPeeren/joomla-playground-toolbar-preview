@@ -191,6 +191,7 @@
       display: inline-block;
       min-inline-size: min(36ch, 100%);
       min-block-size: 1lh;
+      overflow-wrap: anywhere;
     }
 
     #pull-request:not([hidden]) { display: contents; }
@@ -522,17 +523,18 @@
       #playground-toolbar .statusbar { min-block-size: var(--summary-size); }
     }
 
-    /* Slides open and closed where the browser can animate to the content's own height; elsewhere it just switches. */
+    /* Slides open and closed: a grid row can animate to the height of its content in every browser that knows
+       ::details-content (Firefox has no interpolate-size); elsewhere it just switches. */
     @media (prefers-reduced-motion: no-preference) {
-      #playground-toolbar { interpolate-size: allow-keywords; }
-
       #playground-toolbar::details-content {
-        block-size: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0fr);
         overflow: clip;
-        transition: block-size 0.2s ease-out, content-visibility 0.2s allow-discrete;
+        transition: grid-template-rows 0.2s ease-out, content-visibility 0.2s allow-discrete;
       }
 
-      #playground-toolbar[open]::details-content { block-size: auto; }
+      #playground-toolbar[open]::details-content { grid-template-rows: minmax(0, 1fr); }
     }
   </style>
   <script type="module" crossorigin src="./assets/playground-DcnO1U5-.js"></script>
